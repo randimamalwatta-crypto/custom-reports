@@ -1,0 +1,43 @@
+<div class="month-issue-report">
+    <h2>Month Issue Summary - 2025-08</h2>
+    <table class="custom-report">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>GIN</th>
+                <th>Department</th>
+                <th>Amount Rs.</th>
+                <th>Description</th>
+                <!-- dynamic dept headers will be added by JS -->
+            </tr>
+        </thead>
+        <tbody id="report-data">
+            <!-- Table rows will be injected via JS -->
+        </tbody>
+    </table>
+
+    <style>
+        table.custom-report {
+            border-collapse: collapse;
+            width: 100%;
+            font-family: Arial, sans-serif;
+        }
+        table.custom-report th, table.custom-report td {
+            border: 1px solid #333;
+            padding: 6px 10px;
+            text-align: left;
+        }
+        table.custom-report th {
+            font-weight: bold;
+            background-color: #f2f2f2;
+        }
+        table.custom-report td.currency {
+            text-align: right;
+        }
+        table.custom-report tr.total-row {
+            font-weight: bold;
+            background-color: #e6e6e6;
+        }
+    </style>
+</div>
+

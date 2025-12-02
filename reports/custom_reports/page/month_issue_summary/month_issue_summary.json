@@ -1,0 +1,27 @@
+{
+ "content": null,
+ "creation": "2025-11-13 15:07:20.291731",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "fa fa-list",
+ "idx": 0,
+ "modified": "2025-11-13 15:07:20.291731",
+ "modified_by": "Administrator",
+ "module": "Custom Reports",
+ "name": "month-issue-summary",
+ "owner": "Administrator",
+ "page_name": "month-issue-summary",
+ "roles": [
+  {
+   "role": "Administrator"
+  },
+  {
+   "role": "Accounts Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Month Issue Summary"
+}

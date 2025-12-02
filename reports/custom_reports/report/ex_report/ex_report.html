@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Ex Report PDF</title>
+
+    <style>
+        body {
+            font-family: Helvetica, Arial, sans-serif;
+            font-size: 12px;
+            margin: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .sub-title {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 13px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 6px;
+        }
+
+        th {
+            font-weight: bold;
+            background: #f0e6c5;
+        }
+
+        .bold {
+            font-weight: bold;
+            background: #f9f2d7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Monthly Issues Summary Report</h2>
+    <div class="sub-title">
+        {{ month }} {{ year }}
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Date</th>
+                <th>GIN</th>
+                <th>Department</th>
+                <th>Description</th>
+                <th style="text-align:right">Amount</th>
+                <th style="text-align:right">Total Amount</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for row in data %}
+            <tr class="{{ 'bold' if row.bold else '' }}">
+                <td>{{ row.no or "" }}</td>
+                <td>{{ row.posting_date or "" }}</td>
+                <td>{{ row.gin or "" }}</td>
+                <td>{{ row.department or "" }}</td>
+                <td>{{ row.description or "" }}</td>
+                <td style="text-align:right">{{ row.amount or "" }}</td>
+                <td style="text-align:right">{{ row.dept_total or "" }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+
+    </table>
+
+</body>
+</html>
+
